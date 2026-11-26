@@ -21,3 +21,9 @@
     # texto[0] y texto[1] # primera mitad y segunda mitad
 #"Py" in palabra     # Comprueba si contiene "Py"
 # texto.zfill(3) # Rellena los espacios que faltan con 0 -> si tengo 45 -> 045 y así
+
+# Instrucción	Función
+# lista.sort()	Ordena de menor a mayor
+# lista.sort(reverse=True)	Ordena de mayor a menor
+# nuevalista = sorted(lista)	Devuelve una nueva lista ordenada
+# lista.reverse()	Invierte el orden actual
