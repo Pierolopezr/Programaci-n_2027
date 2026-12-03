@@ -264,6 +264,10 @@ print("---------EJERCICIO 15--------------")
 #iii. As palabras que comecen coa letra A. Por exemplo, si recibe Antes de abrir, debe devoltar, Antes abrir.
 def ejercicio15():
     print("hola mundo")
+
+    # 1
+    texto1 = "Universal Serial Bus"
+
 ejercicio15()
 print("-----------------------")
 print("-----------------------")
@@ -314,5 +318,3 @@ print("---------EJERCICIO 23--------------")
 # O analizador ten  a función de contar palabras, caracteres e encontrar a palabra mais longa.
 # Mostrar os resultados por pantalla.
 print("-----------------------")
-
-
