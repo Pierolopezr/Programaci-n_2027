@@ -17,6 +17,8 @@
 # palabra = palabra.replace("G", "P")  #creo una nueva cadena y la guardo
 # palabra = "P" + palabra[1:]  # creo una nueva cadena mediante concatenación
 # texto1 = texto[::2]   # Creo una nueva cadena y recorro la cadena de 2 en 2
+# palabra[inicio:fin:paso]
+# palabra[::-1] , todo en reversa
 # texto.split(": ", 1) # Indica el split que se parte en dos en el punto ":" donde está en el texto
     # texto[0] y texto[1] # primera mitad y segunda mitad
 #"Py" in palabra     # Comprueba si contiene "Py"
@@ -24,6 +26,16 @@
 
 # Instrucción	Función
 # lista.sort()	Ordena de menor a mayor
+# Método	¿Modifica la lista original?	¿Qué devuelve?
+# lista.sort()	Sí	None -> por eso se pone asi sin igualar nada y solo imprimir lista
+# sorted(lista)	No	Una nueva lista ordenada
 # lista.sort(reverse=True)	Ordena de mayor a menor
 # nuevalista = sorted(lista)	Devuelve una nueva lista ordenada
 # lista.reverse()	Invierte el orden actual
+# recorrer una lista al revez con for:
+# for i in range(len(numeros)-1, -1, -1): // El tercer parámetro indica que avanzamos de uno en uno hacia atrás.
+#     print(numeros[i])
+# MATRICES
+# for i in range(len(matriz)):
+#     for j in range(len(matriz[i])):
+#         print(matriz[i][j]) # El primero recorre las filas y el segundo las columnas.
